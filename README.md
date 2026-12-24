@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569242.svg)](https://doi.org/10.5281/zenodo.25569242) Archived on Zenodo: version 1.0.2, doi:10.5281/zenodo.25569242 (all versions: doi:10.5281/zenodo.25569241). Preprint on alphaXiv: [2612.prime-sum-sequences](https://www.alphaxiv.org/abs/2612.prime-sum-sequences), doi:10.83249/zexz-9e35 (not peer reviewed).
 
+Lean theorems registered with Palomar on 24 December 2026: [PALOMAR-2026-12-24-000134](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000134&version=1) (ten theorems, commit `11ce8ff` of the `palomar` branch). Registration is a mechanical check of the proofs; it is not a peer review.
+
 Let **A128280** be the sequence a(0) = 0, a(n) = the least nonnegative integer not used so far such that a(n−1) + a(n) is prime, and **A055265** the same rule on positive integers, started at b(1) = 1.
 
 - A128280: 0, 2, 1, 4, 3, 8, 5, 6, 7, 10, 9, 14, 15, 16, 13, 18, 11, 12, 17, 20, …
